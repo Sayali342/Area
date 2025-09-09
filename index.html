@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>Area of triangle</h1>
+    <div class ="sam">
+    Enter the side1 of triangle: <br>
+    <input type="number" id="a"><br><br>
+    Enter the side2 of triangle: <br>
+    <input type="number" id="b"><br><br>
+    Enter the side3 of triangle: <br>
+    <input type="number" id="c"><br><br>
+    </div>
+    <button onclick="areaT()">Submit</button>
+    <span id="sp"></span>
+    <script>
+        function areaT(){
+            var elements = document.getElementsByClassName("sam");
+            var a = document.querySelector(".sam").value;
+            var b = document.querySelector(".sam").value;
+            var c = document.querySelector(".sam").value;
+
+
+        
+        var s=(a+b+c) /2;
+        var area = Math.sqrt(s*((s-a)*(s-b)*(s-c)));
+
+        document.getElementById("sp").innerHTML = `Area of triangle is  ${area}` ;
+         
+        }
+        //29-11
+        console.log(5+5);
+        console.log("100"-"40"+"60");
+        //dom: document object module
+//string datatypes
+
+        var str = "A string is a sequence of one or more characters that may consist of letters, numbers, or symbols. Strings in JavaScript are primitive data types and immutable, which means they are unchanging.As strings are the way we display and work with text, and text is our main way of communicating and understanding through computers, strings are one of the most fundamental concepts of programming to be familiar with.";
+        var str2 = "The Java programming language is object-oriented and provides applications for several platforms. The compiled code of the JavaScript new line is written on most OS (Bytecode) platforms, including Windows, Linux, and Mac OS, when a programmer develops a Java application. Java inherits a large part online is written on most OS (Bytecode) platforms, including Windows, Linux, and Mac OS, when a programmer develops a Java application.";
+      var str1="abcdef"
+        console.log(str1.charAt(17));
+        console.log(str2.charAt(16));
+        console.log(str1.slice(0,4));
+        console.log(str2.split(" "));
+        
+        console.log(str1.concat(str2));
+       
+        
+        
+    </script>
+    
+    
+    
+</body>
+</html>
